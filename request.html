@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Request Blood - BloodConnect AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect AI</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html" class="active">Request</a></li>
+        <li><a href="hospital.html">Hospital</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+  </header>
+
+  <section class="page-banner">
+    <h1>Request Blood</h1>
+    <p>Submit emergency or normal blood requests.</p>
+  </section>
+
+  <section class="form-section">
+    <form id="requestForm" class="glass-form">
+      <div class="form-grid">
+        <input type="text" id="patientName" placeholder="Patient Name" required />
+        <input type="text" id="attenderName" placeholder="Attender Name" required />
+        <input type="text" id="contactNumber" placeholder="Contact Number" required />
+        <select id="requiredBlood" required>
+          <option value="">Required Blood Group</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>AB+</option>
+          <option>AB-</option>
+          <option>O+</option>
+          <option>O-</option>
+        </select>
+
+        <input type="number" id="units" placeholder="Units Required" required />
+        <input type="text" id="hospitalName" placeholder="Hospital Name" required />
+        <input type="text" id="requestCity" placeholder="City" required />
+        <select id="urgency" required>
+          <option value="">Urgency Level</option>
+          <option>Normal</option>
+          <option>Urgent</option>
+          <option>Critical</option>
+        </select>
+      </div>
+
+      <textarea id="notes" placeholder="Additional Notes"></textarea>
+
+      <button type="submit" class="btn primary-btn">Submit Blood Request</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect AI | Saving Lives ❤️</p>
+  </footer>
+
+  <script src="js/request.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+</html>

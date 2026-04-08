@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BloodConnect AI - Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect AI</div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="hospital.html">Hospital</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Save Lives with One Click ❤️</h1>
+      <p>Find blood donors instantly near you</p>
+
+      <div class="search-box">
+        <select id="bloodGroup">
+          <option value="">Select Blood Group</option>
+          <option>A+</option>
+          <option>A-</option>
+          <option>B+</option>
+          <option>B-</option>
+          <option>AB+</option>
+          <option>AB-</option>
+          <option>O+</option>
+          <option>O-</option>
+        </select>
+
+        <input type="text" id="cityInput" placeholder="Enter City" />
+        <button id="searchBtn">Search</button>
+      </div>
+
+      <div class="hero-buttons">
+        <a href="donate.html" class="btn white-btn">Become Donor</a>
+        <a href="request.html" class="btn white-btn">Request Blood</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat-card">
+      <h2 id="donorCount">0+</h2>
+      <p>Registered Donors</p>
+    </div>
+    <div class="stat-card">
+      <h2 id="livesCount">0+</h2>
+      <p>Lives Saved</p>
+    </div>
+    <div class="stat-card">
+      <h2 id="hospitalCount">0+</h2>
+      <p>Hospitals Connected</p>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Why Choose Us?</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>⚡ Instant Matching</h3>
+        <p>Find nearest donors in seconds.</p>
+      </div>
+      <div class="feature-card">
+        <h3>📍 GPS Tracking</h3>
+        <p>Locate donors around your city quickly.</p>
+      </div>
+      <div class="feature-card">
+        <h3>🚨 Emergency Mode</h3>
+        <p>Broadcast urgent blood requests instantly.</p>
+      </div>
+      <div class="feature-card">
+        <h3>⭐ Trusted Donors</h3>
+        <p>Verified donor records and availability status.</p>
+      </div>
+    </div>
+  </section>
+
+   <section class="search-results-section">
+   <h2>Available Donors</h2>
+   <p id="searchMessage" class="search-message"></p>
+   <div id="searchResults" class="cards-grid"></div>
+   </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect AI | Saving Lives ❤️</p>
+  </footer>
+
+  <div class="chatbot-box">
+    <div class="chatbot-header">🧑‍⚕️ Ask BloodBot</div>
+    <div id="chatbotMessages" class="chatbot-messages">
+      <div class="bot-msg">Hello! Ask me about donation, blood groups, eligibility, or emergencies.</div>
+    </div>
+    <div class="chatbot-input-wrap">
+      <input type="text" id="chatInput" placeholder="Ask something..." />
+      <button id="askBotBtn">Ask</button>
+    </div>
+  </div>
+
+  <button class="emergency-float" id="emergencyBtn">🚨</button>
+
+  <script src="js/app.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+</html>

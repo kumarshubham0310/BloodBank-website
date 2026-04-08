@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital - BloodConnect AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect AI</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="hospital.html" class="active">Hospital</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+  </header>
+
+  <section class="page-banner">
+    <h1>Hospital Registration</h1>
+    <p>Partner hospitals can register here.</p>
+  </section>
+
+  <section class="form-section">
+    <form id="hospitalForm" class="glass-form">
+      <div class="form-grid">
+        <input type="text" id="hospitalRegName" placeholder="Hospital Name" required />
+        <input type="text" id="hospitalCity" placeholder="City" required />
+        <input type="text" id="hospitalState" placeholder="State" required />
+        <input type="text" id="hospitalPhone" placeholder="Phone Number" required />
+        <input type="email" id="hospitalEmail" placeholder="Email" required />
+        <input type="text" id="hospitalAddress" placeholder="Address" required />
+      </div>
+
+      <button type="submit" class="btn primary-btn">Register Hospital</button>
+    </form>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect AI | Saving Lives ❤️</p>
+  </footer>
+
+  <script src="js/hospital.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+</html>

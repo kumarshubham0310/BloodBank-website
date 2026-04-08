@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - BloodConnect AI</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect AI</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="hospital.html">Hospital</a></li>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+  </header>
+
+  <section class="page-banner">
+    <h1>Dashboard</h1>
+    <p>View donors, requests, and hospitals.</p>
+  </section>
+
+  <section class="dashboard-section">
+    <div class="dashboard-cards">
+      <div class="dash-card">
+        <h3>Total Donors</h3>
+        <p id="dashDonors">0</p>
+      </div>
+      <div class="dash-card">
+        <h3>Total Requests</h3>
+        <p id="dashRequests">0</p>
+      </div>
+      <div class="dash-card">
+        <h3>Total Hospitals</h3>
+        <p id="dashHospitals">0</p>
+      </div>
+      <div class="dash-card">
+        <h3>Available Donors</h3>
+        <p id="dashAvailable">0</p>
+      </div>
+    </div>
+
+    <div class="dashboard-block">
+      <h2>Registered Donors</h2>
+      <div id="donorList" class="cards-grid"></div>
+    </div>
+
+    <div class="dashboard-block">
+      <h2>Blood Requests</h2>
+      <div id="requestList" class="cards-grid"></div>
+    </div>
+
+    <div class="dashboard-block">
+      <h2>Partner Hospitals</h2>
+      <div id="hospitalList" class="cards-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect AI | Saving Lives ❤️</p>
+  </footer>
+
+  <script src="js/dashboard.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+</html>
