@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital Login - BloodConnect</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="hospital.html">Hospital</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+    <div class="profile-chip hidden" id="navProfile"><span class="profile-avatar">👤</span><span class="profile-name"></span></div>
+  </header>
+
+  <section class="page-banner auth">
+    <div class="banner-grid">
+      <div class="banner-copy">
+        <span class="eyebrow">Hospital Access</span>
+        <h1>Hospital login</h1>
+        <p>Sign in with your hospital credentials to manage requests and communicate with requesters.</p>
+      </div>
+      <div class="banner-visual">
+        <div class="banner-card">
+          <div class="banner-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="banner-card-item">
+            <h3>Trusted control</h3>
+            <p>Approve requests, coordinate hospital responses, and manage network health.</p>
+          </div>
+          <div class="banner-card-item">
+            <h3>Quick actions</h3>
+            <p>Access the hospital dashboard for instant oversight and updates.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="auth-page">
+    <div class="auth-layout">
+      <div class="auth-info">
+        <span class="eyebrow">Hospital login</span>
+        <h2>Access the BloodConnect hospital workspace.</h2>
+        <p>Use hospital credentials to review requests, coordinate support, and manage partner details.</p>
+        <div class="info-list">
+          <div class="info-item">
+            <h3>Hospital control</h3>
+            <p>Review requests, confirm patient details, and coordinate support quickly.</p>
+          </div>
+          <div class="info-item">
+            <h3>Secure access</h3>
+            <p>Hospital access is protected and isolated from requester accounts.</p>
+          </div>
+        </div>
+      </div>
+      <div class="auth-panel">
+        <div class="glass-form auth-card">
+          <h1>Hospital Login</h1>
+          <p>Enter hospital credentials to continue.</p>
+
+          <form id="adminLoginForm">
+            <input type="email" id="adminEmail" placeholder="Hospital Email" required />
+            <input type="password" id="adminPassword" placeholder="Password" required />
+            <button type="submit" class="btn primary-btn full-btn">Login as Hospital</button>
+          </form>
+
+          <p class="auth-switch">
+            Not a hospital?
+            <a href="login.html">Go to user login</a>
+          </p>
+
+          <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect | Saving Lives ❤️</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+</html>
