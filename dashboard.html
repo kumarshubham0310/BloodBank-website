@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard - BloodConnect</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="hospital.html">Hospital</a></li>
+        <li><a href="dashboard.html" class="active">Dashboard</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+    <div class="profile-chip hidden" id="navProfile"><span class="profile-avatar">👤</span><span class="profile-name"></span></div>
+  </header>
+
+  <section class="page-banner dashboard">
+    <div class="banner-grid">
+      <div class="banner-copy">
+        <span class="eyebrow">Dashboard</span>
+        <h1>Monitor your blood network</h1>
+        <p>View requests, hospitals, and analytics in one beautifully designed dashboard.</p>
+      </div>
+      <div class="banner-visual">
+        <div class="banner-card">
+          <div class="banner-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="banner-card-item">
+            <h3>Realtime insights</h3>
+            <p>Track demand, availability, and partner activity instantly.</p>
+          </div>
+          <div class="banner-card-item">
+            <h3>Powerful metrics</h3>
+            <p>See your impact through clear, modern analytics.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dashboard-intro">
+    <div class="intro-copy">
+      <span class="eyebrow">Dashboard</span>
+      <h2 id="dashboardWelcome">Overview of requests and partners</h2>
+      <p>Track the latest activity across blood requests and hospital registrations in one polished interface.</p>
+    </div>
+    <div class="dashboard-highlight">
+      <h3>Quick Insight</h3>
+      <p>Monitor availability, urgency, and network health with fast access to the most important metrics.</p>
+    </div>
+  </section>
+
+  <section class="dashboard-section">
+    <div class="dashboard-cards">
+      <div class="dash-card">
+        <i class="fas fa-hospital icon"></i>
+        <h3>Total Hospitals</h3>
+        <p id="dashHospitals">0</p>
+      </div>
+      <div class="dash-card">
+        <i class="fas fa-file-medical-alt icon"></i>
+        <h3>Total Requests</h3>
+        <p id="dashRequests">0</p>
+      </div>
+      <div class="dash-card">
+        <i class="fas fa-clock icon"></i>
+        <h3>Open Requests</h3>
+        <p id="dashOpenRequests">0</p>
+      </div>
+      <div class="dash-card">
+        <i class="fas fa-user-md icon"></i>
+        <h3>Hospital Partners</h3>
+        <p id="dashPartners">0</p>
+      </div>
+    </div>
+
+    <div class="dashboard-block">
+      <h2>Data Analytics</h2>
+      <div class="charts-grid">
+        <div class="chart-container">
+          <h3>Blood Type Distribution</h3>
+          <canvas id="bloodTypeChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <h3>Request Urgency Levels</h3>
+          <canvas id="urgencyChart"></canvas>
+        </div>
+        <div class="chart-container">
+          <h3>Request Status Distribution</h3>
+          <canvas id="availabilityChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <div class="dashboard-block">
+      <h2>Blood Requests</h2>
+      <div id="requestList" class="cards-grid"></div>
+    </div>
+
+    <div class="dashboard-block">
+      <h2>Partner Hospitals</h2>
+      <div id="hospitalList" class="cards-grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect | Saving Lives ❤️</p>
+  </footer>
+
+  <script src="js/dashboard.js"></script>
+  <script src="js/darkmode.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</body>
+</html>
