@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BloodConnect - Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect</div>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="hospital.html">Hospital</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+    <div class="profile-chip hidden" id="navProfile"><span class="profile-avatar">👤</span><span class="profile-name"></span></div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-copy">
+        <span class="eyebrow">Blood donation landing page</span>
+        <h1>Save lives with faster request coordination</h1>
+        <p>Connect hospitals, requesters, and emergency support in your city — fast, simple, and safe.</p>
+
+        <div class="search-box">
+          <select id="bloodGroup">
+            <option value="">Select Blood Group</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+            <option>O+</option>
+            <option>O-</option>
+          </select>
+
+          <input type="text" id="cityInput" placeholder="Enter City" />
+          <button id="searchBtn">Search</button>
+        </div>
+
+        <div class="hero-buttons">
+          <a href="hospital.html" class="btn primary-btn">Partner Hospital</a>
+          <a href="request.html" class="btn white-btn">Request Blood</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+
+          <div class="hero-card-body">
+            <div class="hero-stat-row">
+              <div class="hero-stat">
+                <strong>24k+</strong>
+                <span>Requests active</span>
+              </div>
+              <div class="hero-stat">
+                <strong>1h</strong>
+                <span>Fast response</span>
+              </div>
+            </div>
+
+            <div class="hero-screen">
+              <div class="phone-top"></div>
+              <div class="phone-content">
+                <div class="phone-card">
+                  <h4>A+</h4>
+                  <p>Available in Delhi</p>
+                </div>
+                <div class="phone-card secondary">
+                  <h4>O-</h4>
+                  <p>Available in Mumbai</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats">
+    <div class="stat-card">
+      <h2 id="donorCount">0+</h2>
+      <p>Open Requests</p>
+    </div>
+    <div class="stat-card">
+      <h2 id="livesCount">0+</h2>
+      <p>Request Responses</p>
+    </div>
+    <div class="stat-card">
+      <h2 id="hospitalCount">0+</h2>
+      <p>Hospitals Connected</p>
+    </div>
+  </section>
+
+  <section class="features">
+    <h2>Why Choose Us?</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>⚡ Instant Matching</h3>
+        <p>Find nearest donors in seconds.</p>
+      </div>
+      <div class="feature-card">
+        <h3>📍 GPS Tracking</h3>
+        <p>Locate hospital support around your city quickly.</p>
+      </div>
+      <div class="feature-card">
+        <h3>🚨 Emergency Mode</h3>
+        <p>Broadcast urgent blood requests instantly.</p>
+      </div>
+      <div class="feature-card">
+        <h3>⭐ Trusted Partners</h3>
+        <p>Verified hospitals and request coordinators for faster support.</p>
+      </div>
+    </div>
+  </section>
+
+   <section class="search-results-section">
+   <h2>Recent Requests</h2>
+   <p id="searchMessage" class="search-message"></p>
+   <div id="searchResults" class="cards-grid"></div>
+   </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect | Saving Lives ❤️</p>
+  </footer>
+
+  <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+
+  <div class="chatbot-box" id="chatbotBox">
+    <div class="chatbot-header">
+      <span>🧑‍⚕️ Ask BloodBot</span>
+      <button class="close-btn" id="closeChatBtn" aria-label="Close chat">✕</button>
+    </div>
+    <div id="chatbotMessages" class="chatbot-messages">
+      <div class="bot-msg">Hello! Ask me about donation, blood groups, eligibility, or emergencies.</div>
+    </div>
+    <div class="chatbot-input-wrap">
+      <input type="text" id="chatInput" placeholder="Ask something..." />
+      <button id="askBotBtn">Ask</button>
+    </div>
+  </div>
+
+  <button class="emergency-float" id="emergencyBtn">🚨</button>
+
+  <script src="js/app.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+</html>
