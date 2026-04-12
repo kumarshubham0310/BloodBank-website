@@ -142,6 +142,16 @@ Bloodbank-Project/
 
 Contributions are welcome! Fork, improve, and submit pull requests.
 
+## 📸 Screenshots
+
+### 🏠 Homepage
+![Homepage](screenshot(2).png)
+
+### 🔍 Search Feature
+![Search](screenshot(3).png)
+
+
+
 
 ---
 ## **Team Shrivers**
