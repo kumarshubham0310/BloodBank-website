@@ -48,6 +48,7 @@ function setDemoData() {
   if (!localStorage.getItem("requests")) {
     const requests = [
       {
+        id: Date.now() + 4,
         patientName: "Ankit",
         attenderName: "Ravi",
         contactNumber: "9999999999",
@@ -56,7 +57,8 @@ function setDemoData() {
         hospitalName: "City Hospital",
         requestCity: "Patna",
         urgency: "Urgent",
-        notes: "Need before evening"
+        notes: "Need before evening",
+        status: "Sent"
       }
     ];
     localStorage.setItem("requests", JSON.stringify(requests));
@@ -78,15 +80,15 @@ function setDemoData() {
 }
 
 function updateHomeStats() {
-  const donors = getData("donors");
+  const requests = getData("requests");
   const hospitals = getData("hospitals");
 
-  const donorCount = document.getElementById("donorCount");
+  const requestCount = document.getElementById("donorCount");
   const livesCount = document.getElementById("livesCount");
   const hospitalCount = document.getElementById("hospitalCount");
 
-  if (donorCount) donorCount.textContent = donors.length + "+";
-  if (livesCount) livesCount.textContent = Math.max(donors.length * 2, 5) + "+";
+  if (requestCount) requestCount.textContent = requests.length + "+";
+  if (livesCount) livesCount.textContent = Math.max(requests.length * 2, 5) + "+";
   if (hospitalCount) hospitalCount.textContent = hospitals.length + "+";
 }
 

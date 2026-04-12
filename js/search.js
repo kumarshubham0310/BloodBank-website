@@ -12,13 +12,13 @@ function renderDonors(list) {
   if (list.length === 0) {
     resultsBox.innerHTML = "";
     if (searchMessage) {
-      searchMessage.textContent = "No available donors found for the selected blood group and city.";
+      searchMessage.textContent = "No available partners found for the selected blood group and city.";
     }
     return;
   }
 
   if (searchMessage) {
-    searchMessage.textContent = `${list.length} donor(s) found.`;
+    searchMessage.textContent = `${list.length} partner(s) found.`;
   }
 
   resultsBox.innerHTML = list.map((donor) => `

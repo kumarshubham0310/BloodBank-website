@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Hospital - BloodConnect AI</title>
+  <title>Hospital - BloodConnect</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">🩸 BloodConnect AI</div>
+    <div class="logo">🩸 BloodConnect</div>
     <nav>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -20,30 +20,78 @@
       </ul>
     </nav>
     <button id="darkModeToggle" class="dark-btn">🌙</button>
+    <div class="profile-chip hidden" id="navProfile"><span class="profile-avatar">👤</span><span class="profile-name"></span></div>
   </header>
 
-  <section class="page-banner">
-    <h1>Hospital Registration</h1>
-    <p>Partner hospitals can register here.</p>
+  <section class="page-banner hospital">
+    <div class="banner-grid">
+      <div class="banner-copy">
+        <span class="eyebrow">Partner hospitals</span>
+        <h1>Hospital Registration</h1>
+        <p>Join our network of healthcare partners to streamline blood requests and care delivery.</p>
+      </div>
+      <div class="banner-visual">
+        <div class="banner-card">
+          <div class="banner-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="banner-card-item">
+            <h3>120+</h3>
+            <p>Hospitals registered on the platform.</p>
+          </div>
+          <div class="banner-card-item">
+            <h3>Secure</h3>
+            <p>Protected hospital access and trusted match coordination.</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="form-section">
-    <form id="hospitalForm" class="glass-form">
-      <div class="form-grid">
-        <input type="text" id="hospitalRegName" placeholder="Hospital Name" required />
-        <input type="text" id="hospitalCity" placeholder="City" required />
-        <input type="text" id="hospitalState" placeholder="State" required />
-        <input type="text" id="hospitalPhone" placeholder="Phone Number" required />
-        <input type="email" id="hospitalEmail" placeholder="Email" required />
-        <input type="text" id="hospitalAddress" placeholder="Address" required />
+    <div class="content-grid">
+      <div class="page-side">
+        <div class="info-card">
+          <span class="eyebrow">Hospital partner</span>
+          <h2>Build reliable blood support for your patients.</h2>
+          <p>Register your facility to get instant access to hospital support and blood request coordination.</p>
+          <div class="info-list">
+            <div class="info-item">
+              <h3>Partner network</h3>
+              <p>Join hospitals across the region sharing critical blood availability.</p>
+            </div>
+            <div class="info-item">
+              <h3>Request control</h3>
+              <p>Manage donation requests and track fulfillment efficiently.</p>
+            </div>
+            <div class="info-item">
+              <h3>Verified access</h3>
+              <p>Only approved hospitals receive secure request matches.</p>
+            </div>
+          </div>
+        </div>
       </div>
+      <div class="form-panel">
+        <form id="hospitalForm" class="glass-form">
+          <div class="form-grid">
+            <input type="text" id="hospitalRegName" placeholder="Hospital Name" required />
+            <input type="text" id="hospitalCity" placeholder="City" required />
+            <input type="text" id="hospitalState" placeholder="State" required />
+            <input type="text" id="hospitalPhone" placeholder="Phone Number" required />
+            <input type="email" id="hospitalEmail" placeholder="Email" required />
+            <input type="text" id="hospitalAddress" placeholder="Address" required />
+          </div>
 
-      <button type="submit" class="btn primary-btn">Register Hospital</button>
-    </form>
+          <button type="submit" class="btn primary-btn">Register Hospital</button>
+        </form>
+      </div>
+    </div>
   </section>
 
   <footer class="footer">
-    <p>© 2026 BloodConnect AI | Saving Lives ❤️</p>
+    <p>© 2026 BloodConnect | Saving Lives ❤️</p>
   </footer>
 
   <script src="js/hospital.js"></script>

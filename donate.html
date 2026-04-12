@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Donate Blood - BloodConnect AI</title>
+  <title>Donate Blood - BloodConnect</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">🩸 BloodConnect AI</div>
+    <div class="logo">🩸 BloodConnect</div>
     <nav>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
@@ -20,49 +20,97 @@
       </ul>
     </nav>
     <button id="darkModeToggle" class="dark-btn">🌙</button>
+    <div class="profile-chip hidden" id="navProfile"><span class="profile-avatar">👤</span><span class="profile-name"></span></div>
   </header>
 
-  <section class="page-banner">
-    <h1>Become a Blood Donor</h1>
-    <p>Register yourself and help save lives.</p>
+  <section class="page-banner donate">
+    <div class="banner-grid">
+      <div class="banner-copy">
+        <span class="eyebrow">Become a donor</span>
+        <h1>Become a Blood Donor</h1>
+        <p>Register yourself and help save lives by joining our trusted donor community.</p>
+      </div>
+      <div class="banner-visual">
+        <div class="banner-card">
+          <div class="banner-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="banner-card-item">
+            <h3>24k+</h3>
+            <p>Verified donors available across cities.</p>
+          </div>
+          <div class="banner-card-item">
+            <h3>Fast matching</h3>
+            <p>Get matched with requests in under an hour.</p>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <section class="form-section">
-    <form id="donorForm" class="glass-form">
-      <div class="form-grid">
-        <input type="text" id="name" placeholder="Full Name" required />
-        <input type="number" id="age" placeholder="Age" required />
-        <input type="text" id="phone" placeholder="Phone Number" required />
-        <input type="email" id="email" placeholder="Email Address" required />
-
-        <select id="blood" required>
-          <option value="">Select Blood Group</option>
-          <option>A+</option>
-          <option>A-</option>
-          <option>B+</option>
-          <option>B-</option>
-          <option>AB+</option>
-          <option>AB-</option>
-          <option>O+</option>
-          <option>O-</option>
-        </select>
-
-        <input type="text" id="city" placeholder="City" required />
-        <input type="text" id="state" placeholder="State" required />
-        <input type="date" id="lastDonation" />
+    <div class="content-grid">
+      <div class="page-side">
+        <div class="info-card">
+          <span class="eyebrow">Make a difference</span>
+          <h2>Donate blood and support lifesaving care.</h2>
+          <p>One donation can impact patients in critical need. Complete the form to join our trusted donor network.</p>
+          <div class="info-list">
+            <div class="info-item">
+              <h3>Fast verification</h3>
+              <p>Submit your details and get matched to requests quickly.</p>
+            </div>
+            <div class="info-item">
+              <h3>Verified connections</h3>
+              <p>Your donation reaches hospitals and patients safely.</p>
+            </div>
+            <div class="info-item">
+              <h3>Flexible availability</h3>
+              <p>You can update your donation status anytime.</p>
+            </div>
+          </div>
+        </div>
       </div>
+      <div class="form-panel">
+        <form id="donorForm" class="glass-form">
+          <div class="form-grid">
+            <input type="text" id="name" placeholder="Full Name" required />
+            <input type="number" id="age" placeholder="Age" required />
+            <input type="text" id="phone" placeholder="Phone Number" required />
+            <input type="email" id="email" placeholder="Email Address" required />
 
-      <label class="checkbox-wrap">
-        <input type="checkbox" id="available" checked />
-        Available for donation
-      </label>
+            <select id="blood" required>
+              <option value="">Select Blood Group</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+              <option>O+</option>
+              <option>O-</option>
+            </select>
 
-      <button type="submit" class="btn primary-btn">Register as Donor</button>
-    </form>
+            <input type="text" id="city" placeholder="City" required />
+            <input type="text" id="state" placeholder="State" required />
+            <input type="date" id="lastDonation" />
+          </div>
+
+          <label class="checkbox-wrap">
+            <input type="checkbox" id="available" checked />
+            Available for donation
+          </label>
+
+          <button type="submit" class="btn primary-btn">Register as Donor</button>
+        </form>
+      </div>
+    </div>
   </section>
 
   <footer class="footer">
-    <p>© 2026 BloodConnect AI | Saving Lives ❤️</p>
+    <p>© 2026 BloodConnect | Saving Lives ❤️</p>
   </footer>
 
   <script src="js/donate.js"></script>

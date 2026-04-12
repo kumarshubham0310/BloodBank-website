@@ -3,30 +3,102 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Login - BloodConnect AI</title>
+  <title>Login - BloodConnect</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <section class="auth-page">
-    <div class="auth-card">
-      <h1>Login</h1>
-      <p>Access your BloodConnect AI account</p>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="hospital.html">Hospital</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html" class="active">Login</a></li>
+      </ul>
+    </nav>
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+    <div class="profile-chip hidden" id="navProfile"><span class="profile-avatar">👤</span><span class="profile-name"></span></div>
+  </header>
 
-      <form id="loginForm">
-        <input type="email" id="loginEmail" placeholder="Email" required />
-        <input type="password" id="loginPassword" placeholder="Password" required />
-        <button type="submit" class="btn primary-btn full-btn">Login</button>
-      </form>
-
-      <p class="auth-switch">
-        Don’t have an account?
-        <a href="signup.html">Create one</a>
-      </p>
-
-      <a href="index.html" class="back-link">← Back to Home</a>
+  <section class="page-banner auth">
+    <div class="banner-grid">
+      <div class="banner-copy">
+        <span class="eyebrow">Login</span>
+        <h1>Access your account</h1>
+        <p>Sign in to manage your requests and hospital connections.</p>
+      </div>
+      <div class="banner-visual">
+        <div class="banner-card">
+          <div class="banner-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="banner-card-item">
+            <h3>Secure login</h3>
+            <p>Access your secure dashboard and account settings.</p>
+          </div>
+          <div class="banner-card-item">
+            <h3>Fast access</h3>
+            <p>Get back to managing blood requests and donations quickly.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
+  <section class="form-section">
+    <div class="content-grid">
+      <div class="page-side">
+        <div class="info-card">
+          <span class="eyebrow">Welcome back</span>
+          <h2>Secure access to your blood network.</h2>
+          <p>Manage your profile, request details, and request history from one beautiful dashboard.</p>
+          <div class="info-list">
+            <div class="info-item">
+              <h3>Fast login</h3>
+              <p>Sign in quickly and continue helping patients without delay.</p>
+            </div>
+            <div class="info-item">
+              <h3>Secure access</h3>
+              <p>Your account is protected with modern session controls.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="form-panel">
+        <div class="glass-form auth-card">
+          <h1>User Login</h1>
+          <p>Access your BloodConnect account and manage your requests.</p>
+
+          <form id="loginForm">
+            <input type="email" id="loginEmail" placeholder="Email" required />
+            <input type="password" id="loginPassword" placeholder="Password" required />
+            <button type="submit" class="btn primary-btn full-btn">Login</button>
+          </form>
+
+          <p class="auth-switch">
+            Need hospital access?
+            <a href="admin-login.html">Hospital login</a>
+          <p class="auth-switch">
+            Don’t have an account?
+            <a href="signup.html">Create one</a>
+          </p>
+
+          <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect | Saving Lives ❤️</p>
+  </footer>
+
   <script src="js/auth.js"></script>
+  <script src="js/darkmode.js"></script>
 </body>
 </html>

@@ -3,31 +3,102 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Signup - BloodConnect AI</title>
+  <title>Signup - BloodConnect</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
-  <section class="auth-page">
-    <div class="auth-card">
-      <h1>Create Account</h1>
-      <p>Join BloodConnect AI today</p>
+  <header class="navbar">
+    <div class="logo">🩸 BloodConnect</div>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="donate.html">Donate</a></li>
+        <li><a href="request.html">Request</a></li>
+        <li><a href="hospital.html">Hospital</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="login.html">Login</a></li>
+      </ul>
+    </nav>
+    <button id="darkModeToggle" class="dark-btn">🌙</button>
+    <div class="profile-chip hidden" id="navProfile"><span class="profile-avatar">👤</span><span class="profile-name"></span></div>
+  </header>
 
-      <form id="signupForm">
-        <input type="text" id="signupName" placeholder="Full Name" required />
-        <input type="email" id="signupEmail" placeholder="Email" required />
-        <input type="password" id="signupPassword" placeholder="Password" required />
-        <button type="submit" class="btn primary-btn full-btn">Signup</button>
-      </form>
-
-      <p class="auth-switch">
-        Already have an account?
-        <a href="login.html">Login</a>
-      </p>
-
-      <a href="index.html" class="back-link">← Back to Home</a>
+  <section class="page-banner auth">
+    <div class="banner-grid">
+      <div class="banner-copy">
+        <span class="eyebrow">Create Account</span>
+        <h1>Join BloodConnect</h1>
+        <p>Create a free account to start connecting with hospitals and emergency requests.</p>
+      </div>
+      <div class="banner-visual">
+        <div class="banner-card">
+          <div class="banner-card-header">
+            <span class="dot red"></span>
+            <span class="dot yellow"></span>
+            <span class="dot green"></span>
+          </div>
+          <div class="banner-card-item">
+            <h3>Trusted network</h3>
+            <p>Join a verified community of hospitals and requesters.</p>
+          </div>
+          <div class="banner-card-item">
+            <h3>Easy setup</h3>
+            <p>Create your profile and start helping today.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
+  <section class="auth-page">
+    <div class="auth-layout">
+      <div class="auth-info">
+        <span class="eyebrow">Get started</span>
+        <h2>Create your BloodConnect account.</h2>
+        <p>Sign up in seconds to join our request and hospital community, and start saving lives today.</p>
+        <div class="info-list">
+          <div class="info-item">
+            <h3>Quick signup</h3>
+            <p>Create an account fast and begin using the platform immediately.</p>
+          </div>
+          <div class="info-item">
+            <h3>Trusted network</h3>
+            <p>Be part of a verified network of hospitals and requesters.</p>
+          </div>
+        </div>
+      </div>
+      <div class="auth-panel">
+        <div class="glass-form auth-card">
+          <h1>Create Account</h1>
+          <p>Join BloodConnect today</p>
+
+          <form id="signupForm">
+            <input type="text" id="signupName" placeholder="Full Name" required />
+            <input type="email" id="signupEmail" placeholder="Email" required />
+            <select id="signupRole" required>
+              <option value="requester">Requester</option>
+              <option value="hospital">Hospital</option>
+            </select>
+            <input type="password" id="signupPassword" placeholder="Password" required />
+            <button type="submit" class="btn primary-btn full-btn">Signup</button>
+          </form>
+
+          <p class="auth-switch">
+            Already have an account?
+            <a href="login.html">Login</a>
+          </p>
+
+          <a href="index.html" class="back-link">← Back to Home</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© 2026 BloodConnect | Saving Lives ❤️</p>
+  </footer>
+
   <script src="js/auth.js"></script>
+  <script src="js/darkmode.js"></script>
 </body>
 </html>
