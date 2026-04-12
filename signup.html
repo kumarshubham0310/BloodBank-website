@@ -4,6 +4,173 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Signup - BloodConnect</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="auth-body">
+  <div class="auth-container">
+    <!-- Left Side - Branding -->
+    <div class="auth-left">
+      <div class="auth-left-content">
+        <div class="auth-logo-section">
+          <div class="auth-logo-icon">🩸</div>
+          <h1 class="auth-brand">BloodConnect</h1>
+          <p class="auth-tagline">Saving Lives with Technology</p>
+        </div>
+        
+        <div class="auth-benefits">
+          <div class="benefit-item">
+            <i class="fas fa-user-check"></i>
+            <h3>Easy Registration</h3>
+            <p>Create your account in just a few steps</p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-network-wired"></i>
+            <h3>Connect & Match</h3>
+            <p>Join a network of verified blood donors and hospitals</p>
+          </div>
+          <div class="benefit-item">
+            <i class="fas fa-hands-helping"></i>
+            <h3>Help Others</h3>
+            <p>Make an impact by giving or requesting blood</p>
+          </div>
+        </div>
+
+        <div class="auth-stats">
+          <div class="stat">
+            <span class="stat-number">50k+</span>
+            <span class="stat-label">Lives Saved</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number">200+</span>
+            <span class="stat-label">Cities</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right Side - Signup Form -->
+    <div class="auth-right">
+      <div class="auth-form-wrapper">
+        <div class="auth-form-header">
+          <h2 class="auth-form-title">Create Account</h2>
+          <p class="auth-form-subtitle">Join us to save lives today</p>
+        </div>
+
+        <form id="signupForm" class="auth-form">
+          <div class="form-group">
+            <label for="signupName">Full Name</label>
+            <div class="input-wrapper">
+              <i class="fas fa-user form-icon"></i>
+              <input type="text" id="signupName" placeholder="Enter your full name" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="signupEmail">Email Address</label>
+            <div class="input-wrapper">
+              <i class="fas fa-envelope form-icon"></i>
+              <input type="email" id="signupEmail" placeholder="Enter your email" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="signupRole">Account Type</label>
+            <div class="input-wrapper">
+              <i class="fas fa-briefcase form-icon"></i>
+              <select id="signupRole" required>
+                <option value="">Select your role</option>
+                <option value="requester">Blood Requester</option>
+                <option value="donor">Blood Donor</option>
+                <option value="hospital">Hospital</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="signupPassword">Password</label>
+            <div class="input-wrapper">
+              <i class="fas fa-lock form-icon"></i>
+              <input type="password" id="signupPassword" placeholder="Create a strong password" required />
+              <i class="fas fa-eye password-toggle" onclick="togglePassword('signupPassword')"></i>
+            </div>
+            <div class="password-strength">
+              <div class="strength-bar"></div>
+            </div>
+          </div>
+
+          <div class="form-group checkbox-group">
+            <input type="checkbox" id="agreeTerms" required />
+            <label for="agreeTerms">I agree to the <a href="#" class="auth-link">Terms of Service</a> and <a href="#" class="auth-link">Privacy Policy</a></label>
+          </div>
+
+          <button type="submit" class="auth-btn primary-btn">
+            <span>Create Account</span>
+            <i class="fas fa-arrow-right"></i>
+          </button>
+        </form>
+
+        <div class="auth-divider">
+          <span>or join with</span>
+        </div>
+
+        <div class="social-login">
+          <button type="button" class="social-btn">
+            <i class="fas fa-envelope"></i>
+          </button>
+          <button type="button" class="social-btn">
+            <i class="fas fa-phone"></i>
+          </button>
+        </div>
+
+        <div class="auth-footer">
+          <p>Already have an account? <a href="login.html" class="auth-link">Sign in</a></p>
+          <p><a href="index.html" class="auth-link">← Back to Home</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function togglePassword(inputId) {
+      const input = document.getElementById(inputId);
+      const toggle = event.target;
+      if (input.type === 'password') {
+        input.type = 'text';
+        toggle.classList.remove('fa-eye');
+        toggle.classList.add('fa-eye-slash');
+      } else {
+        input.type = 'password';
+        toggle.classList.remove('fa-eye-slash');
+        toggle.classList.add('fa-eye');
+      }
+    }
+
+    document.getElementById('signupPassword')?.addEventListener('input', function() {
+      const strength = calculatePasswordStrength(this.value);
+      const bar = document.querySelector('.strength-bar');
+      bar.style.width = strength + '%';
+      bar.style.backgroundColor = strength < 33 ? '#ef4444' : strength < 66 ? '#f59e0b' : '#10b981';
+    });
+
+    function calculatePasswordStrength(password) {
+      let strength = 0;
+      if (password.length >= 8) strength += 25;
+      if (password.match(/[a-z]+/)) strength += 25;
+      if (password.match(/[A-Z]+/)) strength += 25;
+      if (password.match(/[0-9]+/) || password.match(/[!@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]+/)) strength += 25;
+      return strength;
+    }
+  </script>
+  <script src="js/auth.js"></script>
+  <script src="js/darkmode.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Signup - BloodConnect</title>
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
