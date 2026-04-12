@@ -153,9 +153,17 @@ Contributions are welcome! Fork, improve, and submit pull requests.
 
 
 ---
-## **Team Shrivers**
-* **Shubham Kumar : Frontend Developer**
-* **Nilabh Kishlay : Backend Developer**
+## 👨‍💻 Team
+
+### 🏆 Team Name: Shrivers
+
+| Name              | Role                        | Branch | Year |
+|------------------|-----------------------------|--------|------|
+| Shubham Kumar    | Team Leader / Backend       | CSE    | 1st  |
+| Nilabh Kishlay   | Frontend & AI Integration   | CSE    | 1st  |
+
+📍 **Institute:** NIT Patna  
+🎯 **Theme:** Healthcare & Medical
 ---
 
 
