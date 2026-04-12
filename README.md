@@ -142,15 +142,14 @@ Bloodbank-Project/
 
 Contributions are welcome! Fork, improve, and submit pull requests.
 
+
 ## 📸 Screenshots
 
 ### 🏠 Homepage
-![Homepage](screenshot(2).png)
+![Homepage](Screenshot%20(2).png)
 
-### 🔍 Search Feature
-![Search](screenshot(3).png)
-
-
+### 📊 Dashboard
+![Dashboard](screenshot%20(3).png)
 
 
 ---
