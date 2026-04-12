@@ -9,7 +9,7 @@
 
 ## 🌟 Live Demo
 
-🔗 *(Add live demo URL here if available)*
+🔗  https://kumarshubham0310.github.io/BloodBank-website/
 
 ---
 
@@ -138,65 +138,17 @@ Bloodbank-Project/
 
 ---
 
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone the repository
-
-```bash
-git clone https://github.com/your-username/Bloodbank-Project.git
-cd Bloodbank-Project
-```
-
-### 2️⃣ Install backend dependencies
-
-```bash
-cd server
-npm install
-```
-
-### 3️⃣ Create local environment file
-
-Create `server/.env` with:
-
-```env
-PORT=4000
-JWT_SECRET=your_jwt_secret_here
-NODE_ENV=development
-```
-
-### 4️⃣ Run the app
-
-```bash
-cd server
-npm run dev
-```
-
-Open your browser at `http://localhost:4000`
-
----
-
-## 🔐 Notes
-
-* `.env` is local only and should not be committed
-* Backend currently provides demo APIs
-* Layer in real database and authentication for production
-
----
-
-## 🏆 Why This Project Works for Hackathons
-
-* ✅ Real social impact problem
-* ✅ Clean UI and fast MVP delivery
-* ✅ Simple architecture for quick iteration
-* ✅ Easy to extend with AI, database, and hospital workflows
-
----
-
 ## ❤️ Contribution
 
 Contributions are welcome! Fork, improve, and submit pull requests.
 
+
 ---
+**Team Shrivers**
+**Shubham Kumar : Frontend Developer**
+**Nilabh Kishlay : Backend Developer**
+---
+
 
 ## 📜 License
 
