@@ -27,7 +27,7 @@ Current systems usually:
 
 ## 💡 Our Solution
 
-**BloodConnect** is a fast, hackathon-ready platform that:
+**BloodConnect** is a fast platform that:
 
 * ⚡ Matches donors with receivers by blood group and city
 * 🏥 Integrates hospitals into one centralized workflow
@@ -144,9 +144,9 @@ Contributions are welcome! Fork, improve, and submit pull requests.
 
 
 ---
-**Team Shrivers**
-**Shubham Kumar : Frontend Developer**
-**Nilabh Kishlay : Backend Developer**
+## **Team Shrivers**
+* **Shubham Kumar : Frontend Developer**
+* **Nilabh Kishlay : Backend Developer**
 ---
 
 
