@@ -151,8 +151,8 @@ bloodconnect-ai/
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/bloodconnect-ai.git
-cd bloodconnect-ai
+git clone https://github.com/kumarshubham0310/BloodBank-website.git
+cd BloodBank-website
 ```
 
 ---
@@ -172,13 +172,6 @@ index.html
 ```bash
 cd server
 npm install
-```
-
-Create `.env` file:
-
-```env
-GEMINI_API_KEY=your_api_key_here
-PORT=3000
 ```
 
 Run server:
@@ -214,8 +207,8 @@ npm start
 
 ## 👨‍💻 Team
 
-* **Your Name** – Frontend + AI Integration
-* **Teammate Name** – Backend + Features
+* **Shubham Kumar** – Frontend + AI Integration
+* **Nilabh Kishlay** – Backend + Features
 
 ---
 
