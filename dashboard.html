@@ -66,25 +66,25 @@
 
   <section class="dashboard-section">
     <div class="dashboard-cards">
-      <div class="dash-card">
-        <i class="fas fa-hospital icon"></i>
-        <h3>Total Hospitals</h3>
-        <p id="dashHospitals">0</p>
-      </div>
-      <div class="dash-card">
-        <i class="fas fa-file-medical-alt icon"></i>
-        <h3>Total Requests</h3>
-        <p id="dashRequests">0</p>
-      </div>
-      <div class="dash-card">
-        <i class="fas fa-droplet icon"></i>
-        <h3>Total Donors</h3>
+      <div class="dash-card" data-target="donorsSection">
+        <i class="fas fa-user icon"></i>
+        <h3>Registered Donors</h3>
         <p id="dashDonors">0</p>
       </div>
-      <div class="dash-card">
+      <div class="dash-card" data-target="requestsSection">
         <i class="fas fa-users icon"></i>
-        <h3>Total Requesters</h3>
+        <h3>Registered Requesters</h3>
         <p id="dashRequesters">0</p>
+      </div>
+      <div class="dash-card" data-target="hospitalsSection">
+        <i class="fas fa-hospital icon"></i>
+        <h3>Partner Hospitals</h3>
+        <p id="dashHospitals">0</p>
+      </div>
+      <div class="dash-card" data-target="requestsSection">
+        <i class="fas fa-file-medical-alt icon"></i>
+        <h3>Registered Requests</h3>
+        <p id="dashRequests">0</p>
       </div>
     </div>
 
@@ -106,22 +106,17 @@
       </div>
     </div>
 
-    <div class="dashboard-block">
+    <div class="dashboard-block" id="donorsSection">
       <h2>Registered Donors</h2>
       <div id="donorList" class="cards-grid"></div>
     </div>
 
-    <div class="dashboard-block">
-      <h2>Blood Requesters</h2>
-      <div id="requesterList" class="cards-grid"></div>
-    </div>
-
-    <div class="dashboard-block">
-      <h2>Blood Requests</h2>
+    <div class="dashboard-block" id="requestsSection">
+      <h2>Registered Requests</h2>
       <div id="requestList" class="cards-grid"></div>
     </div>
 
-    <div class="dashboard-block">
+    <div class="dashboard-block" id="hospitalsSection">
       <h2>Partner Hospitals</h2>
       <div id="hospitalList" class="cards-grid"></div>
     </div>
@@ -131,8 +126,38 @@
     <p>© 2026 BloodConnect | Saving Lives ❤️</p>
   </footer>
 
+  <button class="chatbot-toggle" id="chatbotToggle">💬</button>
+
+  <div class="chatbot-box" id="chatbotBox">
+    <div class="chatbot-header">
+      <span>🧑‍⚕️ Ask BloodBot</span>
+      <button class="close-btn" id="closeChatBtn" aria-label="Close chat">✕</button>
+    </div>
+    <div id="chatbotMessages" class="chatbot-messages">
+      <div class="bot-msg">Hello! Ask me about donation, blood groups, eligibility, requests, or emergencies.</div>
+    </div>
+    <div class="chatbot-input-wrap">
+      <input type="text" id="chatInput" placeholder="Ask something..." />
+      <button id="askBotBtn">Ask</button>
+    </div>
+  </div>
+
   <script src="js/dashboard.js"></script>
+  <script src="js/chatbot.js"></script>
   <script src="js/darkmode.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script>
+    window.addEventListener('storage', function () {
+      if (typeof renderDashboard === 'function') {
+        renderDashboard();
+      }
+    });
+
+    setInterval(function () {
+      if (document.visibilityState === 'visible' && typeof renderDashboard === 'function') {
+        renderDashboard();
+      }
+    }, 3000);
+  </script>
 </body>
 </html>
