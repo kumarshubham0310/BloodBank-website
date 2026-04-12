@@ -178,7 +178,6 @@ function renderDashboard() {
   const hospitals = getData('hospitals');
 
   const donorList = document.getElementById('donorList');
-  const requesterList = document.getElementById('requesterList');
   const requestList = document.getElementById('requestList');
   const hospitalList = document.getElementById('hospitalList');
   const welcomeEl = document.getElementById('dashboardWelcome');
@@ -204,13 +203,6 @@ function renderDashboard() {
         <p><strong>Last Donated:</strong> ${d.lastDonation ? new Date(d.lastDonation).toLocaleDateString() : 'N/A'}</p>
       </div>
     `).join('') : `<div class="data-card"><h3>No donors yet</h3><p>Donor registrations will display here.</p></div>`;
-
-  requesterList.innerHTML = requesters.length ? requesters.map(r => `
-      <div class="data-card">
-        <h3>${r.name}</h3>
-        <p><strong>Contact:</strong> ${r.contact}</p>
-      </div>
-    `).join('') : `<div class="data-card"><h3>No requesters yet</h3><p>Requester registrations will display here.</p></div>`;
 
   requestList.innerHTML = requests.length ? requests.map((r, index) => {
     const status = r.status || 'Sent';
